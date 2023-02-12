@@ -1,5 +1,3 @@
-This is a page where all discussion of the program will be documented.
-
 # Design Meeting I - Feb 10th, 2023
 Formalized a set of (tentative) requirements that StarrTracker needs to satisfy before it is considered "complete":
 1. The software must be able to track the location of rockets using a GPS transmitter with sufficient accuracy.
