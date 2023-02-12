@@ -1,1 +1,5 @@
-Welcome to the starrtracker wiki!
+Welcome to the StarrTracker wiki!
+
+> StarrTracker is the tentative name for our group's program used to remotely track the flight trajectory of our rockets during competitions. Each rocket is equipped with a GPS transmitter that allows us to measure the location and altitude of the rocket in real time. StarrTracker provides an interface for the group to watch the location and altitude of the rocket as it updates us with new geospatial information. StarrTracker is intended to run on STARR's custom ground station computer, which is a computer system to be used in the field at rocketry competition sites. It is equipped with the necessary GPS hardware to exchange information with the rocket during flight, which will allow it to be tracked in real time during flight.
+
+The StarrTracker wiki is where all documentation pertaining to the project can be found. This includes a user manual for how to operate the software as well as documents describing the architecture and functionality of the software.
