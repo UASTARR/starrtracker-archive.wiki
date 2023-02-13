@@ -6,8 +6,11 @@
 # Project Structure
 The project structure should take the following form:
 ```
-- /ui
-- /src
+/ui/
+/src/
+  /map/
+    ...
+  ...
 main.cpp
 Makefile
 ```
