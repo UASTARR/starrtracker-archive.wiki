@@ -14,3 +14,33 @@ Below is an abstract description of a software architecture we intend to use for
 Below is a pseudo-CRC/UML diagram describing a handful of the classes needed to model the software and their connections to each other. Each class is described with a couple of its attributes, such as the data it contains or the functionality it performs. A clearer diagram will be produced in the future.
 
 ![20230210_193122](https://user-images.githubusercontent.com/56177399/218337193-9264bcc0-2c5e-4295-b5f2-e21b0653a2f8.jpg)
+
+**CRC Transcription**:
+- Position
+  - Longitude
+  - Latitude
+  - Altitude
+  - Timestamp
+- FlightTrajectory
+  - Array of Positions
+- Map
+  - Region of geographical data
+  - Rocket position
+  - Ground station position
+- MapMarker
+  - Position
+  - How/what to render
+  - *NOTE: Will probably need to be subdivided into two categories: singular markers and group markers*
+- BreadcrumbMarker
+  - Multiple ordered positions
+  - How to render them all
+- COMPort
+  - Serial connection to tracker
+- DataFrame
+  - All the data the GPS transmits in 1 cycle
+- SignalQuality
+  - Measure of signal quality
+  - Analyze?
+- ExportModule
+  - Turns FlightTrajectory into file (.xlsx, .json)
+  - *NOTE: Should also add .csv support too maybe*
