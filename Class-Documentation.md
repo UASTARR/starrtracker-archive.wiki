@@ -1,5 +1,13 @@
 The following list is a grouped alphabetical representation of all the classes used in the project. It contains information about what the class does, its attributes and methods, and its relations to other classes. 
 
+# Data
+
+## COMPort
+A class to represent and manage a connection to an external device through a serial connection.
+
+## SignalQuality
+A class used as a measure of the quality of the signal between the GPS tracker and the ground station.
+
 # Mapping
 
 ## FlightTrajectory
