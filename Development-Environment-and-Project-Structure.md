@@ -9,6 +9,14 @@
 2. Use a virtual machine (as long as it has USB passthrough).
 3. If on Windows, use Windows Subsystem for Linux (especially if on W11 since it has GUI support. W10 can make GUIs work but you need to do some extra work setting up an Xserver for GUI stuff)
 
+## Linux Setup
+- A distro such as Ubuntu 20.04 or newer is recommended
+- Use g++ for the compiler (`sudo apt-get install g++`)
+- Needs make to run project (`sudo apt-get install make`)
+- Also needs Qt and its dependencies:
+  - `sudo apt-get install build-essentials`
+  - `sudo apt-get install qtcreator`
+
 
 # Project Structure
 The project structure should take the following form:
