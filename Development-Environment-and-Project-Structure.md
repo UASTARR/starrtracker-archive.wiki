@@ -17,6 +17,10 @@
   - `sudo apt-get install build-essentials`
   - `sudo apt-get install qtcreator`
 
+## MacOS Setup
+- Make sure that when following the instructions in the guide below, you are installing **QT 5**, NOT QT 6. Qt 6 is not fully backwards-compatible with all the features present in Qt 5, so there is no guarantee the project will work if you use Qt 6.
+- [See this guide for installing Qt and the necessary tools on Mac OS](https://web.stanford.edu/dept/cs_edu/resources/qt/install-mac)
+  - Note that you will skip Steps 6 and 7 since they are not relevant to the development of StarrTracker.
 
 # Project Structure
 The project structure should take the following form:
