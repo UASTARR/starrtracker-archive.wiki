@@ -73,3 +73,11 @@ Makefile
 - The `/src` directory is for all classes under the hood that are not related to the user interface. They might be further subdivided into more directories inside the src folder.
 - `main.cpp` contains the `int main()` function that runs the program. The `main()` method for this application essentially just instantiates a class that represents the entire application.
 - A `Makefile` should be included for compilation and cleanup purposes.
+
+# Quirks with Qt Creator
+Qt Creator is, to be completely honest, a terrible IDE and we do not recommend anyone use it seriously. It plays an integral role in the build process of StarrTracker because it automatically tracks dependencies and creates a makefile to be used to compile the project.
+
+- Qt Creator, for some reason, doesn't support moving files around. In order to move files into different folders, you must:
+  1. Creating the folder you want to move a file into, if it doesn't already exist.
+  2. Right-click on the file in the Qt Creator editor and select "Rename".
+  3. If you have a file called `Class.cpp` and you want to move it from the root directory into a folder called `/code/`, you would rename the file from `Class.cpp` to `/code/Class.cpp`. This will move the file into the folder without breaking any of the dependencies.
