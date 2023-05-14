@@ -54,6 +54,10 @@ This procedure should mostly be the same regardless of OS/setup since it uses co
 
 This procedure was found [on StackOverflow here, if you want more info.](https://stackoverflow.com/questions/26499404/qtcreator-no-valid-kits-found/57352501#57352501)
 
+## (Optional) Part 3: Recommended Settings
+Out of the box, Qt Creator has a couple of strange settings that won't inhibit you from working on the project but I highly recommend tweaking them.
+- To make the sources/headers/forms folders in the editor automatically update with any external file changes, go into the Options menu, go to the `Environment` menu, and change `When files are externally modified` dropdown menu to `Reload All Unchanged Editors`.
+
 # Project Structure
 The project structure should take the following form:
 ```
