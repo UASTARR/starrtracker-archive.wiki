@@ -22,8 +22,10 @@ We strongly recommend using an Ubuntu-based distro of Linux for the sake of comp
 3. Make sure that G++ is installed. This will be the C++ compiler that we'll use to compile the project. You can check if it's installed by typing `g++ --version` in the console. If it doesn't recognize the command, install it with `sudo apt-get install g++`.
 4. Make sure that Make is installed. This will be a tool we use to manage and control the build process. Again, you can check if it's installed with `make --version` and if not installed, install it with `sudo apt-get install make`.
 5. Install build essentials with `sudo apt-get install build-essential`.
-6. Install the Qt5 library with `sudo apt-get install qt5-default`.
+6. Install the Qt5 library with `sudo apt-get install qt5-default`. If this does not work, try `sudo apt-get install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools`.
 7. Install Qt Creator, the IDE used for Qt projects, with `sudo apt-get install qtcreator`.
+8. Install the Qt5 serial port communication tools with `sudo apt-get install libqt5serialport5-dev`
+9. Install Qt5 support for OpenStreetMaps with `sudo apt install qtlocation5-dev qtpositioning5-dev` and `sudo apt install qml-module-qtlocation qml-module-qtpositioning`.
 
 ### Windows 10 Setup (with WSL and Remote Desktop Connection)
 Basically, follow along with this video: [Install Desktop GUI for WSL | WSL Enable Desktop Guide by TroubleChute](https://www.youtube.com/watch?v=QC7a9nowsz8)
