@@ -25,7 +25,8 @@ We strongly recommend using an Ubuntu-based distro of Linux for the sake of comp
 6. Install the Qt5 library with `sudo apt-get install qt5-default`. If this does not work, try `sudo apt-get install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools`.
 7. Install Qt Creator, the IDE used for Qt projects, with `sudo apt-get install qtcreator`.
 8. Install the Qt5 serial port communication tools with `sudo apt-get install libqt5serialport5-dev`
-9. Install Qt5 support for OpenStreetMaps with `sudo apt install qtlocation5-dev qtpositioning5-dev` and `sudo apt install qml-module-qtlocation qml-module-qtpositioning`.
+9. Install the Qt5 graphing tools with `sudo apt-get install libqt5charts-dev`
+10. Install Qt5 support for OpenStreetMaps with `sudo apt install qtlocation5-dev qtpositioning5-dev` and `sudo apt install qml-module-qtlocation qml-module-qtpositioning`.
 
 ### Windows 10 Setup (with WSL and Remote Desktop Connection)
 Basically, follow along with this video: [Install Desktop GUI for WSL | WSL Enable Desktop Guide by TroubleChute](https://www.youtube.com/watch?v=QC7a9nowsz8)
